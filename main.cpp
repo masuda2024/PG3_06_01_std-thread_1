@@ -16,7 +16,7 @@ void AddTwo(int num)
 void SubtractTwo(int num)
 {
 	num -= 2;
-	printf("num - 2; %d\n", num);
+	printf("num - 2: %d\n", num);
 }
 
 int main()
